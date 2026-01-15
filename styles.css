@@ -116,12 +116,8 @@ padding-bottom: 50px;
   padding-bottom: 150px;
 }
 
-.info {
-}
-
 .info .container {
   display: flex;
-
 }
 
 .info__img {
@@ -156,10 +152,6 @@ letter-spacing: -0.531474px;
 color: #5454D4;
 }
 
-.metrics {
-
-}
-
 .metrics .container {
   display: flex;
 }
@@ -181,10 +173,6 @@ font-size: 20px;
 line-height: 30px;
 letter-spacing: -0.625263px;
 color: #696871;
-}
-
-.info__link {
-
 }
 
 .metrics__img {
@@ -238,8 +226,8 @@ color: #696871;
   align-items: center;
 }
 
-.pricing_section .container  {
-  
+.pricing_section {
+  padding-bottom: 150px;
 }
 
 .pricing__header {
@@ -256,65 +244,131 @@ letter-spacing: -1.87579px;
 }
 
 .pricing_tabs {
-  padding-top: 198px;
+  padding-top: 230px;
   height: 65px;
   width: 246px;
   display: flex;
 }
 
 .pricing__button_active {
-border-style: none;
-border-color: #5454D4;
-padding: 17px 57px;
-font-weight: 700;
-font-size: 16px;
-line-height: 21px;
-text-align: center;
-letter-spacing: -0.500211px;
-color: #FFFFFF;
-background: #5454D4;
-border-radius: 10px 0px 0px 10px;
+  border-style: none;
+  border-color: #5454D4;
+  padding: 17px 57px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 21px;
+  text-align: center;
+  letter-spacing: -0.500211px;
+  color: #FFFFFF;
+  background: #5454D4;
+  border-radius: 10px 0px 0px 10px;
 
 }
 
 .pricing__button {
-border-style: none;
-border-color: #fff;
-padding: 17px 57px;
-font-weight: 700;
-font-size: 16px;
-line-height: 21px;
-text-align: center;
-letter-spacing: -0.500211px;
-color: #19191B;
-background: #fff;
-border-radius: 0px 10px 10px 0px;
+  border-style: none;
+  border-color: #fff;
+  padding: 17px 57px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 21px;
+  text-align: center;
+  letter-spacing: -0.500211px;
+  color: #19191B;
+  background: #fff;
+  border-radius: 0px 10px 10px 0px;
 }
 
 .pricing__plans {
-  display: flex;
+  padding-top: 82px;
+  display: grid;
+  grid-template-columns: 1fr 1.14fr 1fr;
   gap: 17px;
 }
 
 .pricing__plan {
-
+  padding: 34px 23px 27px;
+  background: #F8F8F8;
+  border-radius: 10px;
+  text-align: center;
 }
 
 .pricing__plan_titile {
-
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: -0.562737px;
+  color: #696871;
 }
 
 .pricing__plan_price {
-
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 56px;
+  letter-spacing: -1.03448px;
+  color: #19191B;
 }
 
 .pricing__plan_info {
-
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 50px;
+  letter-spacing: -0.531474px;
+  color: #696871;
 }
 
 .pricing__plan_button {
-
+padding: 19px 52px;
+  display: flex;
+  justify-content: center;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 22px;
+  letter-spacing: -0.531474px;
+  color: #5454D4;
 }
-.pricing__plan_active {
 
+.pricing__plan_active {
+  padding: 34px 23px 27px;
+  background: #FF7143;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.pricing__plan_button_active {
+  padding: 19px 52px;
+  display: flex;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: #9F3919;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 22px;
+  letter-spacing: -0.531474px;
+  color: #FFFFFF;
+}
+
+.pricing__plan_titile_active {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: -0.562737px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.pricing__plan_price_active {
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 56px;
+  letter-spacing: -1.03448px;
+  color: #FFFFFF;
+}
+
+.pricing__plan_info_active {
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 50px;
+  letter-spacing: -0.531474px;
+  color: #FFFFFF;
 }
